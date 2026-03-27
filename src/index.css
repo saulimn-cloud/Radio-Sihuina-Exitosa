@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Libre Baskerville", serif;
+  --font-sans: "Inter", sans-serif;
+  --color-brand-primary: #14b8a6; /* Vibrant Teal */
+  --color-brand-secondary: #0f172a; /* Deep Slate */
+  --color-brand-accent: #f43f5e; /* Rose/Red accent */
+  --color-gold: #fbbf24; /* Gold for premium feel */
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+body {
+  @apply font-sans bg-[#020617] text-slate-200 antialiased;
+}
+
+.font-display {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.serif {
+  @apply font-serif;
+}
+
+.glass {
+  @apply bg-slate-900/40 backdrop-blur-xl border border-white/10;
+}
+
+.glass-light {
+  @apply bg-white/5 backdrop-blur-md border border-white/5;
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-teal-400 via-emerald-400 to-teal-500;
+}
+
+.btn-primary {
+  @apply bg-teal-600 hover:bg-teal-500 text-white px-8 py-4 rounded-full font-bold transition-all shadow-lg shadow-teal-900/20 hover:shadow-teal-500/40 active:scale-95 flex items-center gap-2;
+}
+
+.btn-secondary {
+  @apply bg-white/10 hover:bg-white/20 text-white px-8 py-4 rounded-full font-bold transition-all border border-white/10 active:scale-95 flex items-center gap-2;
+}
